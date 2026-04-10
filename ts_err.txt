@@ -1,0 +1,8 @@
+﻿src/app/actions/auth.ts(45,30): error TS2339: Property 'errors' does not exist on type 'ZodError<{ email: string; password: string; full_name: string; role: "student" | "client"; university?: string | undefined; }>'.
+src/app/actions/auth.ts(105,34): error TS2339: Property 'errors' does not exist on type 'ZodError<{ email: string; password: string; }>'.
+src/app/dashboard/gigs/[id]/page.tsx(188,20): error TS2578: Unused '@ts-expect-error' directive.
+src/app/dashboard/gigs/page.tsx(134,14): error TS2578: Unused '@ts-expect-error' directive.
+src/app/dashboard/messages/messages-client.tsx(125,40): error TS2322: Type 'string | null' is not assignable to type 'string'.
+  Type 'null' is not assignable to type 'string'.
+src/app/dashboard/messages/messages-client.tsx(170,36): error TS2322: Type 'string | null' is not assignable to type 'string'.
+  Type 'null' is not assignable to type 'string'.
